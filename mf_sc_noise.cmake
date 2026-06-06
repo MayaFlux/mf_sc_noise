@@ -1,4 +1,4 @@
-set(MF_MIN_VERSION "0.3.0")
+set(MF_MIN_VERSION "0.4.0")
 set(MF_NEEDS_LILA OFF)
 
 file(GLOB_RECURSE _mf_sc_noise_sources CONFIGURE_DEPENDS
